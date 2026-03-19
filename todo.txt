@@ -1,0 +1,6 @@
+esp32 code not tested
+data.js -> map works
+check map error
+
+next step: sensordataX.bin -> sensordataX.txt (works) -> data.js
+    extract lat and lng, calculate intensity (max acc?)

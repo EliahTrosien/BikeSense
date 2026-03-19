@@ -12,7 +12,7 @@ from pathlib import Path
 if len(sys.argv) >= 2:
     in_path = Path(sys.argv[1])
 else:
-    in_path = Path("sensordata.bin")  # <— ggf. anpassen
+    in_path = Path("sensordata/sensordata3.bin")  # <— ggf. anpassen
 
 if len(sys.argv) >= 3:
     out_path = Path(sys.argv[2])

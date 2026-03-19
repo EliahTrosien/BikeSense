@@ -2,7 +2,7 @@ import struct
 import matplotlib.pyplot as plt
 
 # === Parameter ===
-filename = "sensordata3.bin"  # deine binäre Logdatei (Endung egal)
+filename = "./sensordata/sensordata3.bin"  # deine binäre Logdatei (Endung egal)
 accel_range_g = 4             # 2, 4, 8 oder 16 (entspricht deiner MPU-Range)
 use_mps2 = True               # True = in m/s² plotten, False = in g
 
